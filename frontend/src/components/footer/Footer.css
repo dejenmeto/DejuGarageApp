@@ -1,0 +1,102 @@
+.footer {
+  background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%) !important;
+  margin-top: auto;
+}
+
+.footer-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ecf0f1;
+}
+
+.footer-title {
+  color: #ecf0f1;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.footer-links {
+  line-height: 2.2;
+}
+
+.footer-link {
+  color: #bdc3c7 !important;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #3498db !important;
+}
+
+.social-links {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.social-link {
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #bdc3c7;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.social-link:hover {
+  background: #3498db;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.contact-info .contact-item {
+  display: flex;
+  align-items: center;
+  color: #bdc3c7;
+  font-size: 0.9rem;
+}
+
+.contact-info .contact-item i {
+  width: 20px;
+  color: #3498db;
+}
+
+.footer-bottom {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.footer-bottom-links a {
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-bottom-links a:hover {
+  color: #3498db !important;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    text-align: center;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+
+  .contact-info .contact-item {
+    justify-content: center;
+  }
+}
+
+.text-muted {
+  color: #3498db;
+}
+
+.dejen {
+  color: white;
+}

@@ -1,0 +1,109 @@
+.admin-dashboard .stat-card {
+  border: none;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.admin-dashboard .stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.admin-dashboard .stat-icon {
+  opacity: 0.8;
+}
+
+.admin-dashboard .table td {
+  vertical-align: middle;
+}
+
+.employees-list .table img.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.add-employee .card,
+.edit-employee .card {
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.customers-list .badge {
+  font-size: 0.75em;
+}
+.add-customer .card,
+.edit-customer .card {
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.customer-details .card {
+  border: none;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.customer-details .table th {
+  border-top: none;
+  font-weight: 600;
+}
+.orders-list .dropdown-toggle {
+  padding: 0.25rem 0.5rem;
+}
+.add-order .sticky-top {
+  position: sticky;
+  top: 20px;
+}
+
+.add-order .service-item {
+  transition: background-color 0.2s ease;
+}
+
+.add-order .service-item:hover {
+  background-color: #f8f9fa;
+}
+.edit-order .progress {
+  height: 20px;
+}
+
+.edit-order .nav-tabs .nav-link.active {
+  font-weight: 600;
+}
+.services-list .badge {
+  font-size: 0.8em;
+}
+.add-service .card {
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.edit-service .card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.edit-service .form-control,
+.edit-service .form-select {
+  border-radius: 8px;
+  border: 2px solid #e9ecef;
+  padding: 0.75rem 1rem;
+  transition: all 0.3s ease;
+}
+
+.edit-service .form-control:focus,
+.edit-service .form-select:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+.edit-service .btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem 2rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.edit-service .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
